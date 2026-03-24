@@ -1,0 +1,1 @@
+<copy from C:\Users\User\Desktop\tourguide\supabase\functions\Ai\Ai-trip-builder\index.ts>

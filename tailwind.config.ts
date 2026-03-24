@@ -1,0 +1,1 @@
+<copy from C:\Users\User\Desktop\tourguide\tailwind.config.ts>

@@ -1,0 +1,1 @@
+<copy from C:\Users\User\Desktop\tourguide\supabase\migrations\20260216044155_46b64714-dcdb-444e-b586-e8b13200af75.sql>
